@@ -7,18 +7,18 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Rakibul Hasan</h1>
-<h3 align="center">Full-Stack Developer | Automation Expert | Senior Executive at NeexG 🚀</h3>
+<h3 align="center">Web Developer | Automation Expert | Full Stack Developer at NeexG 🚀</h3>
 
 ---
 
 ## 👨‍💻 About Me  
 
-- 💼 **Senior Executive, Developer Team** at **NeexG** (Web Dev & Automation)
-- 🏗️ Specialized in **MERN Stack** (MongoDB, Express.js, React, Node.js)
+- 💼 **Full Stack Developer** at **NeexG** (Web Dev & Automation)
+- 🏗️ Specialized in **MERN Stack** (MongoDB, Express.js, React, Node.js) and **Next.js**
 - 🤖 Expert in **Workflow Automation** using **n8n** and custom scripts
-- 📱 Passionate about **IoT & Hardware Programming** (Arduino, ESP32, nRF modules)
-- 🎓 Student of **Computer Science and Technology** at Bogura Polytechnic Institute
-- 🎮 **Gamer at Heart:** Enthusiastic about **First-Person Shooters (Warzone)** and immersive **Story-based games**.
+- 📱 Passionate about **IoT & Hardware Programming** (Arduino, ESP32)
+- 🎓 Student of **Computer Science and Technology** at **Bogura Polytechnic Institute**
+- 🎮 **Gamer at Heart:** Enthusiastic about **First-Person Shooters (Warzone, BloodStrike)** and immersive **Story-based games**.
 
 ---
 
@@ -26,15 +26,14 @@
 
 ### 👨‍💻 Programming & Scripting  
 <p>
-  <img src="https://skillicons.dev/icons?i=react,firebase,next,nodejs,ts,mongodb,express,py,cpp" />
+  <img src="https://skillicons.dev/icons?i=js,react,firebase,next,nodejs,ts,mongodb,express,py,cpp" />
 </p>
 
-- **Frontend:** React.js, Next.js, HTML5, CSS3, Tailwind CSS
+- **Frontend:** JavaScript, React.js, Next.js, HTML5, CSS3, Tailwind CSS
 - **Backend:** Node.js, Express.js, RESTful APIs
-- **Automation:** n8n, Python scripting
+- **Automation:** n8n
 - **Hardware:** C++ (Arduino/ESP32)
-- **Database:** MongoDB, MySQL
-- **Design:** Figma (UI/UX for SaaS & Dashboards)
+- **Database:** MongoDB
 
 ---
 
@@ -57,8 +56,7 @@
 ## 📂 Featured Projects  
 
 ### [🌐 Personal Portfolio Website](https://rakibul-dev.vercel.app/)
-- My official digital identity showcasing my journey, technical skills, and detailed case studies of my top projects.
-- **Tech Stack:** React.js, Tailwind CSS, and Node.js backend.
+- An immersive galaxy-themed portfolio built with Framer Motion, highlighting my software engineering journey, technical stack, and end-to-end project case studies.
 
 ### [📧 Mailoneapp - Bulk Mailing Solution](https://mailoneapp.vercel.app/)
 - A high-performance platform for scalable email marketing and automated delivery.
@@ -68,20 +66,11 @@
 - Leading the development of a professional agency site providing web solutions and automation services.
 - **Focus:** Performance, scalability, and seamless client onboarding.
 
-<!-- ### [🚀 MERN SaaS - Dynamic Portfolio Builder](https://github.com/rakibjrb/portfolio-saas)
-- A powerful SaaS platform designed to host and manage dynamic personal branding websites.
-- **Features:** Template-based dashboard and dynamic content management via MongoDB. -->
-
-### 🛰️ Maya - Voice Controlled Home Automation
-- An intelligent IoT system designed for environment control via voice commands.
-- **Tech Stack:** ESP32, MQTT/nRF communication, and Web dashboard.
-- **🚀 Future Roadmap:** Integration of **Self-Learning AI** for automated user-behavior routines.
-
 ---
 
 ## 🎓 Professional Experience & Education  
 
-- **Senior Executive, Developer Team** | NeexG  
+- **Full Stack Developer** | NeexG  
 - **Diploma in Engineering (CST)** | Bogura Polytechnic Institute  
 
 ---
@@ -93,27 +82,14 @@
 - 🏆 **Projects:** Build 12+ Projects
 - 🎓 **Credential:** [Credential](https://drive.google.com/file/d/1oVq2xRkKX_cIF-Wy-qTWP97yBBPi2AXC/view)
 
----
 
-## 📊 GitHub Stats  
 
-<!-- <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=rakibjrb&show_icons=true&theme=tokyonight&hide_border=true" alt="Rakibul's GitHub Stats" />
-</p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakibjrb&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p> -->
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rakibjrb&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
+<center>
 
 ## 🌐 Connect With Me  
 
-<p align="left">
+<p align="center">
   <a href="mailto:[rakibjrb572157]">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
@@ -125,6 +101,28 @@
   </a>
 </p>
 
----
 
-⭐ *Always building, always learning.*
+#### ⭐ *Always building, always learning.*
+</center>
+
+<br/>
+<br/>
+
+## 📊 GitHub Stats  
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rakibjrb&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+   <img src="https://github-readme-stats.shion.dev/api?username=rakibjrb&show_icons=false&theme=tokyonight&count_private=true&hide_border=true" alt="Shihab's Stats" />
+  <img src="https://github-readme-stats.shion.dev/api/top-langs/?username=rakibjrb&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://github-profile-trophies.vercel.app/?username=rakibjrb&theme=tokyonight&no-frame=true&border=true&hide_border=false" alt="Trophies" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=rakibjrb&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
+</p>
