@@ -11,7 +11,7 @@
 
 ---
 
-## 👨‍💻 About Me  
+## 👨‍💻 About Me
 
 - 💼 **Full Stack Developer** at **NeexG** (Web Dev & Automation)
 - 🏗️ Specialized in **MERN Stack** (MongoDB, Express.js, React, Node.js) and **Next.js**
@@ -22,9 +22,10 @@
 
 ---
 
-## 🛠️ Technical Skills  
+## 🛠️ Technical Skills
 
-### 👨‍💻 Programming & Scripting  
+### 👨‍💻 Programming & Scripting
+
 <p>
   <img src="https://skillicons.dev/icons?i=js,react,firebase,next,nodejs,ts,mongodb,express,py,cpp" />
 </p>
@@ -37,7 +38,8 @@
 
 ---
 
-### 🌐 Tools  
+### 🌐 Tools
+
 <p>
   <img src="https://skillicons.dev/icons?i=vscode,linux,git,github,postman,figma,vercel,netlify" />
 </p>
@@ -53,25 +55,28 @@
 
 ---
 
-## 📂 Featured Projects  
+## 📂 Featured Projects
 
 ### [🌐 Personal Portfolio Website](https://rakibul-dev.vercel.app/)
+
 - An immersive galaxy-themed portfolio built with Framer Motion, highlighting my software engineering journey, technical stack, and end-to-end project case studies.
 
 ### [📧 Mailoneapp - Bulk Mailing Solution](https://mailoneapp.vercel.app/)
+
 - A high-performance platform for scalable email marketing and automated delivery.
 - **Key Features:** Real-time delivery tracking, template customization, and auto-replace variables for personalization.
 
 ### [🚀 NeexG Agency Platform](https://neexg.com/)
+
 - Leading the development of a professional agency site providing web solutions and automation services.
 - **Focus:** Performance, scalability, and seamless client onboarding.
 
 ---
 
-## 🎓 Professional Experience & Education  
+## 🎓 Professional Experience & Education
 
-- **Full Stack Developer** | NeexG  
-- **Diploma in Engineering (CST)** | Bogura Polytechnic Institute  
+- **Full Stack Developer** | NeexG
+- **Diploma in Engineering (CST)** | Bogura Polytechnic Institute
 
 ---
 
@@ -82,18 +87,15 @@
 - 🏆 **Projects:** Build 12+ Projects
 - 🎓 **Credential:** [Credential](https://drive.google.com/file/d/1oVq2xRkKX_cIF-Wy-qTWP97yBBPi2AXC/view)
 
-
-
-
 <center>
 
-## 🌐 Connect With Me  
+## 🌐 Connect With Me
 
 <p align="center">
-  <a href="mailto:[rakibjrb572157]">
+  <a href="mailto:[rakibul572157@gmail.com]">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
-  <a href="https://www.linkedin.com/in/rakibul-hasan-19">
+  <a href="https://www.linkedin.com/in/rakibul-dev19">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
   </a>
   <a href="https://www.facebook.com/rakibulhasan572157">
@@ -101,14 +103,14 @@
   </a>
 </p>
 
+#### ⭐ _Always building, always learning._
 
-#### ⭐ *Always building, always learning.*
 </center>
 
 <br/>
 <br/>
 
-## 📊 GitHub Stats  
+## 📊 GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=rakibjrb&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
