@@ -61,11 +61,6 @@
 
 - An immersive galaxy-themed portfolio built with Framer Motion, highlighting my software engineering journey, technical stack, and end-to-end project case studies.
 
-### [📧 Mailoneapp - Bulk Mailing Solution](https://mailoneapp.vercel.app/)
-
-- A high-performance platform for scalable email marketing and automated delivery.
-- **Key Features:** Real-time delivery tracking, template customization, and auto-replace variables for personalization.
-
 ### [🚀 NeexG Agency Platform](https://neexg.com/)
 
 - Leading the development of a professional agency site providing web solutions and automation services.
