@@ -7,13 +7,13 @@
 </p>
 
 <h1 align="center">Hi 👋, I'm Rakibul Hasan</h1>
-<h3 align="center">Web Developer | Automation Expert | Full Stack Developer at NeexG 🚀</h3>
+<h3 align="center">Full Stack Web Developer & Automation Expert</h3>
 
 ---
 
 ## 👨‍💻 About Me
 
-- 💼 **Full Stack Developer** at **NeexG** (Web Dev & Automation)
+- 💼 **Frontend Developer** at **NeexG** (Web Dev & Automation)
 - 🏗️ Specialized in **MERN Stack** (MongoDB, Express.js, React, Node.js) and **Next.js**
 - 🤖 Expert in **Workflow Automation** using **n8n** and custom scripts
 - 📱 Passionate about **IoT & Hardware Programming** (Arduino, ESP32)
@@ -30,11 +30,11 @@
   <img src="https://skillicons.dev/icons?i=js,react,firebase,next,nodejs,ts,mongodb,express,py,cpp" />
 </p>
 
-- **Frontend:** JavaScript, React.js, Next.js, HTML5, CSS3, Tailwind CSS
-- **Backend:** Node.js, Express.js, RESTful APIs
+- **Frontend:** JavaScript, TypeScript, React.js, Next.js
+- **Backend:** Node.js, Express.js RESTful APIs
+- **Database:** MongoDB
 - **Automation:** n8n
 - **Hardware:** C++ (Arduino/ESP32)
-- **Database:** MongoDB
 
 ---
 
