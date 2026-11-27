@@ -57,11 +57,21 @@
 
 ## 📂 Featured Projects
 
-### [🌐 Personal Portfolio Website](https://rakibul-dev.vercel.app/)
+### [Personal Portfolio Website](https://rakibul-dev.vercel.app/)
 
 - An immersive galaxy-themed portfolio built with Framer Motion, highlighting my software engineering journey, technical stack, and end-to-end project case studies.
 
-### [🚀 NeexG Agency Platform](https://neexg.com/)
+### [Obiram.io ](https://obiram.io/)
+
+- A multi-tenant SaaS e-commerce platform (Team Project for Client) empowering merchants to build and manage their own online stores
+
+**My Contribution:**
+
+- Developed and maintained the merchant-facing SaaS dashboard using React.js
+- Utilized Ant Design (Antd) UI library for consistent and scalable UI components
+- Worked on dashboard modules including analytics, inventory, and store configuration panels
+
+### [NeexG Agency Platform](https://neexg.com/)
 
 - Leading the development of a professional agency site providing web solutions and automation services.
 - **Focus:** Performance, scalability, and seamless client onboarding.
